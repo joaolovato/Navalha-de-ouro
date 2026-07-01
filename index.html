@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Barbearia Navalha de Ouro — cortes de precisão, barba na navalha e atendimento de respeito. Agende pelo WhatsApp." />
+    <title>Barbearia Navalha de Ouro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+
+      <!-- HEADER -->
+      <header class="site-header" id="topo">
+        <div class="wrap header-row">
+          <a class="brand" href="#topo">
+            <img src="/logo.png" alt="Barbearia Navalha de Ouro" class="brand-mark" />
+            <span class="brand-name">Navalha de Ouro</span>
+            <span class="SITE DEMONSTRATIVO">SITE DEMONSTRATIVO</span>
+          </a>
+
+          <nav class="nav" id="nav">
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">A barbearia</a>
+            <a href="#horarios">Horários</a>
+            <a href="#local">Localização</a>
+          </nav>
+
+          <a class="btn btn-gold header-cta" href="https://wa.me/5500000000000" target="_blank" rel="noopener">
+            Agendar horário
+          </a>
+
+          <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-stripes" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <p class="eyebrow">Barbearia de bairro · desde sempre no capricho</p>
+          <h1 class="hero-title">
+            NAVALHA<br />
+            NA MÃO,<br />
+            <span class="outline">RESPEITO</span><br />
+            NO CORTE.
+          </h1>
+          <p class="hero-sub">
+            Degradê, barba na navalha e acabamento de barbeiro raiz.
+            Aqui o papo é bom e o corte sai redondo — sem pressa, sem gambiarra.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn btn-ghost" href="#servicos">Ver serviços e preços</a>
+          </div>
+        </div>
+        <img src="/logo.png" alt="" class="hero-badge" aria-hidden="true" />
+      </section>
+
+      <!-- MARQUEE -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>DEGRADÊ&nbsp;•&nbsp;BARBA&nbsp;NA&nbsp;NAVALHA&nbsp;•&nbsp;SOBRANCELHA&nbsp;•&nbsp;PIGMENTAÇÃO&nbsp;•&nbsp;CORTE&nbsp;INFANTIL&nbsp;•&nbsp;</span>
+          <span>DEGRADÊ&nbsp;•&nbsp;BARBA&nbsp;NA&nbsp;NAVALHA&nbsp;•&nbsp;SOBRANCELHA&nbsp;•&nbsp;PIGMENTAÇÃO&nbsp;•&nbsp;CORTE&nbsp;INFANTIL&nbsp;•&nbsp;</span>
+        </div>
+      </div>
+
+      <!-- SERVIÇOS -->
+      <section class="section" id="servicos">
+        <div class="wrap">
+          <p class="eyebrow center">O que sai da cadeira</p>
+          <h2 class="section-title center">Serviços</h2>
+
+          <div class="services-grid">
+
+            <article class="service-card">
+              <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="14" r="7" stroke="currentColor" stroke-width="3"/>
+                <circle cx="16" cy="50" r="7" stroke="currentColor" stroke-width="3"/>
+                <path d="M22 19 L54 47" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M22 45 L54 17" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <h3>Corte + Degradê</h3>
+              <p class="service-desc">Máquina e tesoura combinadas para um acabamento redondo, sem falha na nuca.</p>
+              <div class="service-meta"><span>a partir de R$ 45</span><span>45 min</span></div>
+            </article>
+
+            <article class="service-card">
+              <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 40 C 10 20, 30 8, 48 12 C 44 20, 40 24, 30 26 C 40 28, 46 34, 46 44 C 30 50, 16 48, 10 40 Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M46 12 L54 6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <h3>Barba na Navalha</h3>
+              <p class="service-desc">Toalha quente, navalha afiada e contorno definido. Barba com formato de verdade.</p>
+              <div class="service-meta"><span>a partir de R$ 35</span><span>30 min</span></div>
+            </article>
+
+            <article class="service-card">
+              <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 44 Q 32 12 52 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M12 44 Q 32 34 52 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <h3>Combo Corte + Barba</h3>
+              <p class="service-desc">O pacote completo: cabelo alinhado e barba desenhada no mesmo horário.</p>
+              <div class="service-meta"><span>a partir de R$ 70</span><span>1h10</span></div>
+            </article>
+
+            <article class="service-card">
+              <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 24 Q 32 12 50 24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M18 40 Q 32 30 46 40" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <h3>Sobrancelha</h3>
+              <p class="service-desc">Alinhamento na navalha ou pinça, sem tirar a naturalidade do olhar.</p>
+              <div class="service-meta"><span>a partir de R$ 15</span><span>15 min</span></div>
+            </article>
+
+            <article class="service-card">
+              <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="3"/>
+                <path d="M32 20 V32 L40 38" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3>Pigmentação</h3>
+              <p class="service-desc">Disfarça falhas e realça o degradê para um contraste mais fechado.</p>
+              <div class="service-meta"><span>a partir de R$ 25</span><span>20 min</span></div>
+            </article>
+
+            <article class="service-card">
+              <svg class="service-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 46 C 12 46 10 36 16 32 C 12 22 22 14 30 18 C 34 10 46 12 48 20 C 56 22 56 34 48 36" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M22 46 Q 32 40 42 46" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <h3>Corte Infantil</h3>
+              <p class="service-desc">Paciência e desenho leve para a criançada sair satisfeita — e sem choro.</p>
+              <div class="service-meta"><span>a partir de R$ 35</span><span>30 min</span></div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section class="section section-dark" id="sobre">
+        <div class="wrap about-grid">
+          <div class="about-copy">
+            <p class="eyebrow">A casa</p>
+            <h2 class="section-title">Tradição de bairro, técnica de estúdio</h2>
+            <p>
+              A Barbearia Navalha de Ouro nasceu na cadeira de barbeiro do bairro, daquelas onde todo mundo
+              se conhece pelo nome. Hoje é ponto de encontro de quem gosta de um corte bem-feito e de
+              esperar a vez tomando um café, jogando conversa fora.
+            </p>
+            <p>
+              Cada barbeiro da casa é treinado na régua: risco definido, degradê sem escada e barba
+              desenhada de acordo com o formato do rosto. Sem pressa — o horário de saída é reservado
+              só pra você.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num">12+</span>
+                <span class="stat-label">anos de bairro</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">4</span>
+                <span class="stat-label">barbeiros na casa</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">4.9</span>
+                <span class="stat-label">nota dos clientes</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="ribbon-frame">
+              <img src="/logo.png" alt="" class="about-logo" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HORARIOS -->
+      <section class="section" id="horarios">
+        <div class="wrap hours-grid">
+          <div>
+            <p class="eyebrow">Combine seu horário</p>
+            <h2 class="section-title">Funcionamento</h2>
+            <p class="hours-note">
+              Atendimento por ordem de chegada e também com horário marcado pelo WhatsApp —
+              chegando mais cedo, evita fila.
+            </p>
+            <a class="btn btn-gold" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
+          </div>
+          <table class="hours-table">
+            <tbody>
+              <tr><th>Segunda</th><td>Fechado</td></tr>
+              <tr><th>Terça – Sexta</th><td>09:00 — 20:00</td></tr>
+              <tr><th>Sábado</th><td>08:00 — 19:00</td></tr>
+              <tr><th>Domingo</th><td>08:00 — 13:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- LOCALIZAÇÃO / CONTATO -->
+      <section class="section section-dark" id="local">
+        <div class="wrap contact-grid">
+          <div>
+            <p class="eyebrow">Onde encontrar</p>
+            <h2 class="section-title">Endereço &amp; contato</h2>
+            <ul class="contact-list">
+              <li><strong>Endereço</strong><span>Rua Exemplo, 123 — Centro, Sua Cidade/UF</span></li>
+              <li><strong>Telefone / WhatsApp</strong><span>(00) 00000-0000</span></li>
+              <li><strong>Instagram</strong><span>@navalhadeouro</span></li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+              <a class="btn btn-ghost" href="https://instagram.com" target="_blank" rel="noopener">Ver Instagram</a>
+            </div>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="Mapa da Barbearia Navalha de Ouro"
+              src="https://www.google.com/maps?q=Rua+Exemplo+123&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <div class="wrap footer-row">
+          <a class="brand" href="#topo">
+            <img src="/logo.png" alt="Barbearia Navalha de Ouro" class="brand-mark" />
+            <span class="brand-name">Navalha de Ouro</span>
+          </a>
+          <p>&copy; <span id="ano"></span> Barbearia Navalha de Ouro. Todos os direitos reservados.</p>
+        </div>
+      </footer>
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
